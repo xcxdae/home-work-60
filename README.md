@@ -15,3 +15,8 @@
 git clone https://github.com/xcxdae/home-work-60.git
 cd home-work-60
 ```
+
+2. Встановити залежності:
+- npm install
+3. Запустити сервер:
+- npm start
